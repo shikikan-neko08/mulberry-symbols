@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Kepala -->
+  <circle cx="50" cy="20" r="11" fill="#BBDEFB" stroke="#263238" stroke-width="3.5"/>
+  <!-- Tubuh & Kaki Siluet -->
+  <path d="M30 42 C30 35 70 35 70 42 L66 65 C66 68 62 70 58 70 L58 90 C58 92 54 94 52 94 L48 94 C46 94 42 92 42 90 L42 70 C38 70 34 68 34 65 Z" fill="#BBDEFB" stroke="#263238" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Lengan -->
+  <path d="M31 40 L20 54 C18 57 22 60 25 57 L33 46" fill="#BBDEFB" stroke="#263238" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M69 40 L80 54 C82 57 78 60 75 57 L67 46" fill="#BBDEFB" stroke="#263238" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Bintang Titik Nyeri Merah Menyala -->
+  <polygon points="50,32 54,40 63,38 57,45 62,53 53,51 49,59 46,50 37,52 43,45 38,38 46,40" fill="#FF1744" stroke="#B71C1C" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Kilatan Nyeri Radiasi -->
+  <path d="M28 26 L23 20" stroke="#FF1744" stroke-width="3" stroke-linecap="round"/>
+  <path d="M72 26 L77 20" stroke="#FF1744" stroke-width="3" stroke-linecap="round"/>
+  <path d="M50 6 L50 2" stroke="#FF1744" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Pergelangan Tangan -->
+  <path d="M44 92 L44 72 Q44 68 47 66 L50 63 Q53 66 53 72 L53 92 Z" fill="#FFD54F" stroke="#263238" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Telapak & Jari Miring Melambai -->
+  <g transform="rotate(-10, 50, 50)">
+    <path d="M36 64 L36 44 Q36 40 40 40 L60 40 Q64 40 64 44 L64 64 Z" fill="#FFE082" stroke="#263238" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M36 56 C30 54 25 48 28 44 C30 41 34 45 37 48" fill="#FFE082" stroke="#263238" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M39 40 L39 20 C39 16 45 16 45 20 L45 40" fill="#FFE082" stroke="#263238" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M45 40 L45 15 C45 11 51 11 51 15 L51 40" fill="#FFE082" stroke="#263238" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M51 40 L51 18 C51 14 57 14 57 18 L57 40" fill="#FFE082" stroke="#263238" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M57 42 L57 26 C57 22 63 22 63 26 L63 44" fill="#FFE082" stroke="#263238" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Busur Gerakan Lambaian Udara (Waving Motion Arcs) -->
+  <path d="M74 24 C82 32 82 44 74 52" fill="none" stroke="#0288D1" stroke-width="4" stroke-linecap="round"/>
+  <path d="M84 18 C94 30 94 48 84 60" fill="none" stroke="#0288D1" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M20 28 C14 34 14 44 20 50" fill="none" stroke="#0288D1" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
